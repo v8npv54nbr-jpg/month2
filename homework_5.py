@@ -5,10 +5,7 @@ class Contact:
 
     @staticmethod
     def validate_phone_number(phone_number):
-        if len(phone_number) == 10:
-            return True
-        else:
-            return False
+        return len(phone_number) == 10 and phone_number.isdigit()
 
 class ContactList:
     all_contacts = []
@@ -24,9 +21,9 @@ class ContactList:
 print(ContactList.all_contacts)
 
 ContactList.add_contact('Вася Пупкин', '2323231800')
-ContactList.add_contact('Виктор Цой','4394843400')
+ContactList.add_contact('Виктор Цой', '4394843400')
 
 for contact in ContactList.all_contacts:
     print(contact.name, contact.phone_number)
 
-ContactList.add_contact('John Doe','43484949')
+ContactList.add_contact('John Doe', '43484949')
